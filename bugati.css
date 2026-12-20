@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main1{
+    height: 100vh;
+    width: 100vw;
+}
+
+.main1 img {
+    height: 100vh;
+    width: 100vw;
+}
+.main2 h1{
+    font-size: 300%;
+    left: 25px;
+    color: rgb(137, 4, 4);
+    position: absolute;
+    top: 5%;
+}
+.main{
+    position: relative;
+}
+.logo img{
+    
+    top: 20px;
+    height: 33%;
+    right: 20px;
+    top: 40px;
+    position: absolute;
+}
+.main3 table{
+    
+    color: rgba(244, 244, 244, 0.969);
+    position: absolute;
+    top: 150px;
+    left: 20px;
+    border: none;
+}
+.main3 td{
+    
+    font-size: large;
+    padding: 15px;
+    cursor: pointer;
+}
+.main2 h1:hover{
+
+   color: rgb(255, 0, 13);
+   transition: all 0.5s ease-in-out;
+   cursor: pointer;
+   text-decoration:underline;
+}
+.main3 td:hover{
+    color: rgb(255, 0, 13);
+    transition: all 0.5s ease-in-out;
+    text-decoration:underline;
+    padding-left: 30px;
+}
+.main{
+    position:relative;
+    
+}
+marquee{
+    position: absolute;
+    bottom: 25px;
+    color: rgb(226, 180, 180);
+    font-size: xx-large;
+}
+
+
